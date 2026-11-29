@@ -134,6 +134,7 @@ python lessons/day01_qubit_superposition.py
 | 101 | Decoder confidence calibration、reliability diagram 與 temperature scaling | `lessons/day101_decoder_confidence_calibration.py` |
 | 102 | Split conformal decoding、set-valued corrections 與 finite-sample coverage | `lessons/day102_conformal_decoder_sets.py` |
 | 103 | Importance-weighted conformal decoding、noise drift 與 density-ratio correction | `lessons/day103_importance_weighted_conformal.py` |
+| 104 | Sequential syndrome likelihood、Page CUSUM 與 quantum-noise drift detection | `lessons/day104_sequential_noise_drift_detection.py` |
 
 ## 命名慣例
 
