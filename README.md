@@ -135,6 +135,7 @@ python lessons/day01_qubit_superposition.py
 | 102 | Split conformal decoding、set-valued corrections 與 finite-sample coverage | `lessons/day102_conformal_decoder_sets.py` |
 | 103 | Importance-weighted conformal decoding、noise drift 與 density-ratio correction | `lessons/day103_importance_weighted_conformal.py` |
 | 104 | Sequential syndrome likelihood、Page CUSUM 與 quantum-noise drift detection | `lessons/day104_sequential_noise_drift_detection.py` |
+| 105 | Multi-hypothesis GLR-CUSUM、unknown noise drift 與 post-alarm model identification | `lessons/day105_glr_cusum_unknown_drift.py` |
 
 ## 命名慣例
 
