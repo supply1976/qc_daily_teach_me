@@ -139,6 +139,7 @@ python lessons/day01_qubit_superposition.py
 | 106 | Bayesian model averaging、posterior-predictive decoding 與 online drift adaptation | `lessons/day106_bayesian_model_averaged_decoder.py` |
 | 107 | Switching Bayesian decoder、Markov hazard 與 nonstationary noise tracking | `lessons/day107_switching_bayesian_decoder.py` |
 | 108 | HMM forward–backward smoothing、offline noise inference 與 Qiskit recovery | `lessons/day108_hmm_forward_backward_smoothing.py` |
+| 109 | HMM Viterbi decoding、joint MAP trajectory 與 task-specific logical loss | `lessons/day109_hmm_viterbi_decoder.py` |
 
 ## 命名慣例
 
