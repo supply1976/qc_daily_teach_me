@@ -140,6 +140,7 @@ python lessons/day01_qubit_superposition.py
 | 107 | Switching Bayesian decoder、Markov hazard 與 nonstationary noise tracking | `lessons/day107_switching_bayesian_decoder.py` |
 | 108 | HMM forward–backward smoothing、offline noise inference 與 Qiskit recovery | `lessons/day108_hmm_forward_backward_smoothing.py` |
 | 109 | HMM Viterbi decoding、joint MAP trajectory 與 task-specific logical loss | `lessons/day109_hmm_viterbi_decoder.py` |
+| 110 | HSMM explicit-duration decoding、dwell-time prior 與 quantum recovery | `lessons/day110_hsmm_duration_decoder.py` |
 
 ## 命名慣例
 
